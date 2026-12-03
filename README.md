@@ -419,6 +419,7 @@ My leetcode problem solution in c++
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/shreya2717/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
@@ -451,6 +452,7 @@ My leetcode problem solution in c++
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
@@ -468,10 +470,12 @@ My leetcode problem solution in c++
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/shreya2717/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shreya2717/LeetCode-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -692,4 +696,8 @@ My leetcode problem solution in c++
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
