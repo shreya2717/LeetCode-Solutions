@@ -700,4 +700,8 @@ My leetcode problem solution in c++
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shreya2717/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/shreya2717/LeetCode-Solutions/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
